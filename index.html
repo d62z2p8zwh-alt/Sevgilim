@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Sadece İkimiz</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #fff0f5;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .header {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .header h1 {
+            color: #ff69b4;
+            font-size: 24px;
+            margin-bottom: 5px;
+        }
+        .container {
+            width: 100%;
+            max-width: 400px;
+            background: white;
+            padding: 20px;
+            border-radius: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            margin-top: 20px;
+            box-sizing: border-box;
+        }
+        .btn {
+            background-color: #ff69b4;
+            color: white;
+            border: none;
+            padding: 15px 20px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 50px;
+            width: 100%;
+            margin: 10px 0;
+            cursor: pointer;
+            box-shadow: 0 4px 10px rgba(255, 105, 180, 0.3);
+            transition: transform 0.1s;
+        }
+        .btn:active {
+            transform: scale(0.98);
+        }
+        .btn-hungry {
+            background-color: #ff4500;
+            box-shadow: 0 4px 10px rgba(255, 69, 0, 0.3);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Sadece İkimiz ❤️</h1>
+        <p>Her anında yanındayım...</p>
+    </div>
+
+    <div class="container">
+        <!-- AÇIM BUTONU -->
+        <button class="btn btn-hungry" onclick="aciKtim()">Açım! 🍔</button>
+        
+        <!-- SES BUTONLARI -->
+        <button class="btn" onclick="sesCal('gunaydin')">Beni Dinle: Günaydın ☀️</button>
+        <button class="btn" onclick="sesCal('sevgi')">Beni Dinle: Seni Seviyorum 💖</button>
+        
+        <!-- TAKVİM ALANI -->
+        <button class="btn" style="background-color: #9370db; box-shadow:0 4px 10px rgba(147,112,219,0.3)">Takvim & Regl Takibi 🗓️</button>
+    </div>
+
+    <script>
+        function aciKtim() {
+            alert("Harika! Bu butona basıldığında telefonuna bildirim düşecek sistemi bir sonraki adımda bağlayacağız.");
+        }
+        function sesCal(dosyaadi) {
+            alert("Ses dosyalarını yüklediğimizde burası senin sesinle konuşacak!");
+        }
+    </script>
+</body>
+</html>
